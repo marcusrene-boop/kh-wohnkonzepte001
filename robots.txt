@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /de/danke
+Disallow: /en/danke
+Disallow: /de/thank-you
+Disallow: /en/thank-you
+
+Sitemap: https://www.kh-wohnkonzepte.com/sitemap.xml

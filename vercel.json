@@ -1,0 +1,111 @@
+{
+  "framework": null,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/de",
+      "permanent": false
+    },
+    {
+      "source": "/de/komplettsanierung-hamburg-schwerin",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/wohnungssanierung-hamburg-schwerin",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/haussanierung-hamburg-schwerin",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/altbausanierung-hamburg-schwerin",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/energetische-sanierung",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/badsanierung-hamburg-schwerin",
+      "destination": "/de/leistungen/badsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/leistungen/fassade",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/leistungen/elektro",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/leistungen/fenster",
+      "destination": "/de/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/de/projects/hausfassade",
+      "destination": "/de",
+      "permanent": false
+    },
+    {
+      "source": "/en/full-renovation-hamburg-schwerin",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/apartment-flat-renovation-hamburg-schwerin",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/house-renovation-hamburg-schwerin",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/altbausanierung-hamburg-schwerin",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/energetische-sanierung",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/bathroom-renovation-hamburg-schwerin",
+      "destination": "/en/leistungen/badsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/leistungen/fassade",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/leistungen/elektro",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/leistungen/fenster",
+      "destination": "/en/leistungen/komplettsanierung",
+      "permanent": false
+    },
+    {
+      "source": "/en/projects/hausfassade",
+      "destination": "/en",
+      "permanent": false
+    }
+  ]
+}
